@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+.navbar {
+  background-color: #9ccfff;
+}
+.header-info {
+  display: flex;
+  justify-content: space-around;
+  height: 30px;
+}
+.navbar-nav {
+  font-size: 13px;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-around;
+  padding-top: 3px;
+}
+.navbar-nav a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+.footer {
+  background-color: #7ab2b2;
+}
+/* EBF4F6 EAE0CF */

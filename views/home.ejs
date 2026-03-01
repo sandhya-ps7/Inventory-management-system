@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inventory & Material Management</title>
+    <link rel="stylesheet" href="/homeInvent.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="header-info">
+        <div>
+          <img src="image.png" alt="Company Logo" id="logo" />
+        </div>
+        <div>
+          <form class="search-area" action="search.php">
+            <input
+              type="text"
+              placeholder="Search materials..."
+              name="search"
+            />
+            <button type="submit" id="searchBtn">🔍</button>
+          </form>
+        </div>
+        <div class="admin-Logout">
+          <a href="#">Admin</a>
+          <a href="#">Logout</a>
+        </div>
+        <div class="menu-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <nav class="navbar-nav" id="navMenu">
+        <a href="http://localhost:8080/inventory" class="nav-item">Home</a>
+        <a href="http://localhost:8080/product" class="nav-item"
+          >Inventory Management</a
+        >
+        <a href="http://localhost:8080/material/new" class="nav-item"
+          >Material Management</a
+        >
+        <a href="#" class="nav-item">Reports</a>
+        <a href="#" class="nav-item">User Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="Materials">
+        <h3>Materials We Use</h3>
+        <div class="material">
+          <h4>✓ Conductive Core Materials</h4>
+          <div class="cards">
+            <div class="card">
+              <h5 class="card-tit">Copper</h5>
+              <p class="para">
+                Copper is a highly conductive metal widely used in the
+                manufacturing of cables and wires. It offers excellent
+                electrical conductivity, flexibility, and durability, making it
+                ideal for power transmission and communication purposes.
+              </p>
+              <ul>
+                <li>Electrical wiring and power transmission cables</li>
+                <li>Telecommunication cables for high-speed data transfer</li>
+                <li>
+                  Automotive and industrial wiring for reliability and safety
+                </li>
+                <li>Building wiring for long life and low energy loss</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h5 class="card-tit">Aluminium</h5>
+              <p class="para">
+                Aluminium is a lightweight and cost-effective metal commonly
+                used in electrical cables. It provides good conductivity, is
+                resistant to corrosion, and is widely preferred where weight
+                reduction and economic efficiency are important.
+              </p>
+              <ul>
+                <li>Overhead power transmission cables (due to lightweight)</li>
+                <li>Suitable for long-distance power distribution</li>
+                <li>Low-voltage and medium-voltage cables</li>
+                <li>
+                  Cost-efficient alternative to copper in large-scale projects
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h4>✓ Insulation Materials</h4>
+          <div class="cards">
+            <div class="card">
+              <h5 class="card-tit">PVC (Polyvinyl Chloride)</h5>
+              <p class="para">
+                PVC is a durable plastic polymer used as insulation and
+                sheathing in cables. It provides protection, flexibility, and
+                resistance to chemicals, fire, and weathering.
+              </p>
+              <ul>
+                <li>Insulation material for copper and aluminium conductors</li>
+                <li>Sheathing for protection against moisture and heat</li>
+                <li>Household wiring, industrial, and automotive cables</li>
+                <li>Ensures safety and long life of cables</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h5 class="card-tit">XLPE (Cross-Linked Polyethylene)</h5>
+              <p class="para">
+                A thermoset plastic with high thermal resistance, excellent
+                insulation, and mechanical strength.
+              </p>
+              <ul>
+                <li>Insulation in high-voltage power cables</li>
+                <li>Underground power transmission due to heat resistance</li>
+                <li>Durability in industrial and utility cables</li>
+                <li>Ensures safety and longer lifespan</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4>✓ Fiber Optic Core Materials</h4>
+          <div class="cards">
+            <div class="card">
+              <h5 class="card-tit">Optical Fibre (Silica Glass)</h5>
+              <p class="para">
+                Thin strands of glass or plastic that transmit data as light
+                signals, enabling high-speed communication.
+              </p>
+              <ul>
+                <li>
+                  Telecom cables for high-speed internet and voice communication
+                </li>
+                <li>Backbone of data centers and IT networks</li>
+                <li>Long-distance signal transmission with minimal loss</li>
+                <li>Smart city projects and FTTH solutions</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h5 class="card-tit">FRP (Fiber Reinforced Plastic) Rods</h5>
+              <p class="para">
+                A strong, lightweight composite material used for strength and
+                non-conductivity.
+              </p>
+              <ul>
+                <li>Strength member in optical fibre cables</li>
+                <li>Non-metallic reinforcement (rust-free)</li>
+                <li>Increases tensile strength during installation</li>
+                <li>Aerial and underground fibre optic cables</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4>✓ Cable Reinforcement and Protection</h4>
+          <div class="cards">
+            <div class="card">
+              <h5 class="card-tit">Central Strength Member</h5>
+              <p class="para">
+                A central rod (FRP, steel, or dielectric material) placed at the
+                core to provide mechanical strength and maintain cable geometry.
+              </p>
+              <ul>
+                <li>Tensile strength during cable installation and pulling</li>
+                <li>Maintains cable roundness and stability</li>
+                <li>Prevents bending stress from damaging fibres</li>
+                <li>Aerial, underground, and submarine cables</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h5 class="card-tit">Armoring Materials</h5>
+              <p class="para">
+                Protective layer around cables, made of steel wire or tape, for
+                mechanical protection.
+              </p>
+              <ul>
+                <li>Protection in harsh environments (mines, industries)</li>
+                <li>Underground cables against mechanical stress</li>
+                <li>Rodent and termite protection</li>
+                <li>Increases durability and safety</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4>✓ Waterproofing / Filling Compounds</h4>
+          <div class="cards">
+            <div class="card">
+              <h5 class="card-tit">
+                Thixotropic Gel / Water-Blocking Compounds
+              </h5>
+              <p class="para">
+                A protective gel that prevents water ingress in fibre optic
+                cables.
+              </p>
+              <ul>
+                <li>Used in fibre optic loose tubes for water blocking</li>
+                <li>Ensures long life by preventing corrosion</li>
+                <li>Provides shock absorption for delicate fibres</li>
+                <li>Telecom and data transmission cables</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4>✓ Outer Sheath / Jacket</h4>
+          <div class="cards">
+            <div class="card">
+              <h5 class="card-tit">HDPE / MDPE / PE</h5>
+              <p class="para">
+                High-density polyethylene materials for durable cable
+                protection.
+              </p>
+              <ul>
+                <li>Cable ducts and sheathing</li>
+                <li>Mechanical strength and flexibility</li>
+                <li>Underground and underwater cables</li>
+                <li>Resistance to chemicals and moisture</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h5 class="card-tit">LSZH (Low Smoke Zero Halogen)</h5>
+              <p class="para">
+                A flame-retardant cable material that emits very low smoke and
+                no toxic halogens during fire.
+              </p>
+              <ul>
+                <li>Metro railways, airports, hospitals</li>
+                <li>Safety in fire-sensitive environments</li>
+                <li>Indoor wiring for public safety</li>
+                <li>Reduces toxic emissions in case of fire</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4>✓ Supporting & Internal Components</h4>
+          <div class="cards">
+            <div class="card">
+              <h5 class="card-tit">Loose Tube / Rip Cord</h5>
+              <p class="para">
+                A cable design where optical fibres are placed loosely in
+                plastic tubes filled with gel for protection.
+              </p>
+              <ul>
+                <li>Protects fibres from mechanical stress</li>
+                <li>Long-distance outdoor cables</li>
+                <li>Temperature flexibility</li>
+                <li>Telecom and broadband networks</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h5 class="card-tit">Water-blocking Yarns/Tapes</h5>
+              <p class="para">
+                Special synthetic yarns that swell upon contact with water to
+                block its entry.
+              </p>
+              <ul>
+                <li>Prevents water damage in cables</li>
+                <li>Long-term reliability of underground cables</li>
+                <li>Lightweight water blocking solution</li>
+                <li>Maintains cable efficiency and durability</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2025 Inventory & Material Management System. All Rights Reserved.</p>
+      <br />
+      <p>Developed by <b>Sandhya Kushwaha</b></p>
+      <p>
+        Department of Computer Science, Rewa Engineering College, RGPV
+        University
+      </p>
+      <p>Academic Year: 2025</p>
+    </footer>
+
+    <script src="/homeInvent.js"></script>
+  </body>
+</html>

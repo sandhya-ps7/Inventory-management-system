@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory & Material Management System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+    }
+    /* Header */
+    header {
+      background: #003366;
+      color: white;
+      padding: 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 20px; margin:0; }
+    header .user { font-size: 14px; }
+
+    /* Sidebar */
+    .sidebar {
+      width: 200px;
+      background: #2c3e50;
+      color: white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+      padding-top: 60px;
+    }
+    .sidebar a {
+      display: block;
+      padding: 12px;
+      color: white;
+      text-decoration: none;
+    }
+    .sidebar a:hover {
+      background: #1abc9c;
+    }
+
+    /* Main Content */
+    .main {
+      margin-left: 200px;
+      padding: 20px;
+    }
+    header h1{ padding-left: 200px;}
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .card h2 { margin: 0; color: #003366; }
+    .card p { font-size: 14px; color: gray; }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #003366;
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+      background: #003366;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Inventory & Material Management System</h1>
+    <div class="user">Welcome, Admin | <a href="#" >Logout</a></div>
+  </header>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <a href="http://localhost:8080/inventory">Dashboard</a>
+    <a href="http://localhost:8080/product">Inventory</a>
+    <a href="http://localhost:8080/material/new">Materials</a>
+    <a href="#">Purchase Orders</a>
+    <a href="http://localhost:8080/supplier">Our supplier</a>
+    <a href="#">Reports</a>
+    <a href="#">Settings</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <h2>Dashboard</h2>
+
+    <!-- Cards -->
+    <div class="cards">
+      <div class="card">
+        <h2>150</h2>
+        <p>Total Items</p>
+      </div>
+      <div class="card">
+        <h2>85</h2>
+        <p>Raw Materials</p>
+      </div>
+      <div class="card">
+        <h2>60</h2>
+        <p>Finished Goods</p>
+      </div>
+      <div class="card">
+        <h2>5</h2>
+        <p>Low Stock Alerts</p>
+      </div>
+    </div>
+
+    <!-- Recent Transactions Table -->
+    <h3>Recent Transactions</h3>
+    <table>
+      <tr>
+        <th>Date</th>
+        <th>Item</th>
+        <th>Quantity</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>22-Aug-2025</td>
+        <td>Copper Wire</td>
+        <td>50</td>
+        <td>Added</td>
+      </tr>
+      <tr>
+        <td>20-Aug-2025</td>
+        <td>Plastic Cover</td>
+        <td>30</td>
+        <td>Issued</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    Project by Sandhya Kushwaha | Govt Engineering college Rewa MP | 2025
+  </footer>
+
+</body>
+</html>

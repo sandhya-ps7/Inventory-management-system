@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Material Management</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      width: 400px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      width: 100%;
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px;
+      margin-top: 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+  <script>
+    function validateForm() {
+      let name = document.forms["materialForm"]["material_name"].value;
+      let quantity = document.forms["materialForm"]["quantity"].value;
+
+      if (name === "" || quantity === "") {
+        alert("Material name and quantity are required!");
+        return false;
+      }
+      if (quantity <= 0) {
+        alert("Quantity must be greater than 0!");
+        return false;
+      }
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h2>Material Management</h2>
+    <form name="materialForm" action="http://localhost:3306/product" method="post" onsubmit="return validateForm()">
+      <label for="material_name">Material Name:</label>
+      <input type="text" name="material_name" required>
+
+      <label for="category">Category:</label>
+      <select name="category" required>
+        <option value="">--Select--</option>
+        <option value="Raw Material">Raw Material</option>
+        <option value="Finished Goods">Finished Goods</option>
+        <option value="Consumables">Consumables</option>
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" name="quantity" min="1" required>
+
+      <label for="supplier">Supplier:</label>
+      <input type="text" name="supplier"> 
+
+      <button type="submit" >Add Material</button>
+    </form>
+  </div>
+</body>
+</html>
